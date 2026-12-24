@@ -1,0 +1,19 @@
+{
+  "company": "Dwarkesh Energy",
+  "owner": "Solanki Indrajit Sinh HitendraSinh",
+  "whatsapp": "917041974293",
+  "tickets": [
+    {
+      "id": "T-01",
+      "role": "Web Builder Agent",
+      "title": "Build Vadodara shop landing demo",
+      "status": "ready"
+    },
+    {
+      "id": "T-02",
+      "role": "Copy & SEO Agent",
+      "title": "Write Google Maps description for shop listing",
+      "status": "ready"
+    }
+  ]
+}

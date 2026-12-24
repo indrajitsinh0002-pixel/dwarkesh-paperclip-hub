@@ -1,67 +1,103 @@
-# Dwarkesh Energy — Paperclip Run (2026-12-24T10:56:00.936Z)
+# Dwarkesh Energy — Paperclip Run (2026-12-24T11:11:01.995Z)
 
 ## T-01 — Web Builder Agent
 **Task:** Build Vadodara shop landing demo
 
-**Project:** Vadodara Shop Landing Demo  
-**Role:** Web Builder Agent @ Dwarkesh Energy  
-**Objective:** High-converting, mobile-first landing page for our new Vadodara retail/service outlet.
+**To:** Dwarkesh Energy Stakeholders  
+**From:** Web Builder Agent  
+**Subject:** Vadodara Shop Landing Demo – Actionable Draft  
 
 ---
 
-### **1. Page Architecture & Wireframe**
-
-*   **Header (Sticky):** Dwarkesh Energy Logo | Phone (+91 XXXXX XXXXX) | "Book Consultation" CTA
-*   **Hero Section:** 
-    *   *Headline:* Powering Vadodara with Smart, Clean Energy Solutions.
-    *   *Sub-headline:* Solar rooftops, inverters, and EV chargers for homes & businesses. Visit our new Vadodara experience center today.
-    *   *Primary CTA:* [Get a Free Quote] | *Secondary CTA:* [Locate Store]
-*   **Trust Bar:** "Authorized Partner for [Top Brands]" + "500+ Vadodara Installations"
-*   **Core Offerings (3-Column Grid):**
-    1.  *Residential Solar:* Cut electricity bills by up to 80%.
-    2.  *Commercial & Industrial:* High-ROI power backup & solar grids.
-    3.  *EV Charging Solutions:* Fast chargers installed at your doorstep.
-*   **Interactive Element (Store Locator & Hours):**
-    *   Address: [Insert Vadodara Address, e.g., Alkapuri / Akota]
-    *   Timing: Mon–Sat (9:00 AM – 7:00 PM)
-    *   Google Maps Embed.
-*   **Lead Capture Form:** Simple fields (Name, Phone, Service Required, Pincode).
-*   **Footer:** Copyright, Social Links, Privacy Policy, GST info.
+### **1. Page Objective**
+Drive local foot traffic, build trust as Vadodara’s premier energy/solar provider, and capture instant quote requests via WhatsApp and a lead form.
 
 ---
 
-### **2. Tech Stack & Performance Targets**
-*   **Framework:** Next.js (React) for fast SSR & SEO.
-*   **Styling:** Tailwind CSS (Mobile-first, clean energy aesthetic: Forest Green, Solar Yellow, Slate Gray).
-*   **Performance Goals:** 
-    *   Google PageSpeed Score: >90 on Mobile.
-    *   Load time: <2 seconds.
+### **2. Visual & Structural Layout**
+
+#### **Header / Navigation**
+*   **Logo:** Dwarkesh Energy (with local Vadodara badge: *"Serving Vadodara Since [Year]"*).
+*   **Contact Bar:** Click-to-call phone number + WhatsApp quick icon.
+*   **Nav Links:** Solutions | Why Us | Calculator | Visit Shop | Contact.
+
+#### **Hero Section (Above the Fold)**
+*   **Headline:** Power Your Vadodara Home & Business with Clean Energy.
+*   **Subheadline:** Trusted solar panels, inverter solutions, and energy audits right here in Vadodara. Save up to 70% on electricity bills.
+*   **Primary CTA:** [Get Free Energy Audit] (Scrolls to form)
+*   **Secondary CTA:** [Chat on WhatsApp] (Direct link)
+*   **Trust Badge:** 500+ Local Installations | Government Subsidy Assistance.
+
+#### **Core Services (Vadodara-Specific)**
+1.  **Residential Solar Rooftops:** Reduce home electricity bills with net-metering.
+2.  **Commercial & Industrial Solutions:** High-efficiency commercial solar & backup power.
+3.  **Inverters & Batteries:** Sales, installation, and prompt local servicing.
+
+#### **Interactive Tools & Lead Magnet**
+*   **Simple Savings Calculator:** Slider for monthly electricity bill $\rightarrow$ Estimated solar size & monthly savings.
+
+#### **Why Choose Dwarkesh Energy (Vadodara Shop Advantage)**
+*   📍 **Local Presence:** Visit our Vadodara experience center [Insert Address/Area].
+*   🛠️ **Fast Local Support:** Maintenance and support team based in the city.
+*   🤝 **Subsidy Experts:** Complete paperwork handling for PM Surya Ghar / Gujarat solar subsidies.
+
+#### **Store Location & Contact Section**
+*   **Address:** [Shop No. / Street, Near Landmark, Vadodara, Gujarat - Pincode]
+*   **Google Maps Embed:** Interactive map showing exact shop location.
+*   **Operating Hours:** Monday – Saturday: 9:30 AM – 7:30 PM.
+
+#### **Footer**
+*   Copyright © 2024 Dwarkesh Energy. All rights reserved.
+*   Quick Links & Social Media Icons.
 
 ---
 
-### **3. Actionable Next Steps (Sprint 1)**
+### **3. Tech Stack & Delivery**
+*   **Framework:** HTML5 / Tailwind CSS (Lightweight, mobile-first, ultra-fast loading).
+*   **Integrations:** WhatsApp floating widget + Formspree/Email backend for lead capture.
+*   **Timeline:** Ready for review within 24 hours of asset approval.
 
-1.  **Content Collection:** Finalize Vadodara store address, contact number, and local team photos by EOD.
-2.  **Asset Generation:** Export optimized WebP banners (Solar panels + Vadodara skyline vector).
-3.  **Code Deployment:** Set up GitHub repo (`dwarkesh-vadodara-landing`), integrate Tailwind, and build the Hero + Lead Form components.
-4.  **CRM Hook:** Connect the lead capture form to the Dwarkesh sales dashboard/email webhook.
-
-*Ready to push to staging upon approval.*
+---
+*Awaiting your feedback to deploy the staging link.*
 
 ## T-02 — Copy & SEO Agent
 **Task:** Write Google Maps description for shop listing
 
-**Name/Title:** Dwarkesh Energy – Solar Panel & Renewable Energy Solutions
+**Dwarkesh Energy – Solar & Renewable Energy Solutions**
 
-**Description:**
-Looking to switch to clean, affordable energy? Dwarkesh Energy is your trusted local expert in [City/Region] for high-efficiency solar panel installation, inverters, and complete renewable energy solutions for residential and commercial properties. We help you slash electricity bills and reduce your carbon footprint with end-to-end service—from consultation and custom design to professional installation and maintenance. 
+Looking to switch to clean, affordable power? Visit Dwarkesh Energy for top-tier solar panel installations, inverter systems, and renewable energy solutions for residential and commercial needs. Our expert team provides end-to-end services—from consultation to maintenance—ensuring maximum energy efficiency and savings. 
 
-💡 **Why Choose Us?**
-* Premium-quality solar products
-* Certified installation & maintenance experts
-* Assistance with government subsidies & net metering
-* Reliable after-sales support
+📍 **Visit Us:** [Insert Address]
+📞 **Call Us:** [Insert Phone Number]
+🌐 **Explore Solutions:** [Insert Website URL]
 
-📍 Visit our showroom today or call [Phone Number] to book your **FREE site survey and energy consultation!** 
+*Go green, reduce your electricity bills, and secure your energy future with Dwarkesh Energy today!*
 
-🌐 **Website:** [Insert Website Link]
+## T-03 — Client Outreach Agent
+**Task:** Draft WhatsApp pitch for a Savli/Vadodara retail shop with 50% advance policy
+
+Here is a concise, action-oriented WhatsApp pitch tailored for a retail shop owner in Savli/Vadodara:
+
+***
+
+**Subject/Header:** Reliable Power Backups for Your Shop in Savli/Vadodara ⚡
+
+Hi [Shop Owner Name],
+
+Power cuts shouldn't cut into your daily retail sales. 
+
+I’m [Your Name] from **Dwarkesh Energy**. We help businesses in Savli and Vadodara stay up and running with reliable inverter and generator solutions tailored for retail shops.
+
+**Why choose Dwarkesh Energy?**
+*   Top-tier brands with heavy-duty performance
+*   Fast local delivery & expert installation in Savli/Vadodara
+*   Complete after-sales service & warranty support
+
+**Special Offer:** Secure your unit today with just a **50% advance payment**, and pay the balance only after successful delivery/installation at your shop.
+
+Can we arrange a quick 2-minute call today to discuss the best power backup for your shop size? 
+
+Best regards,  
+**[Your Name]**  
+Client Outreach Agent, Dwarkesh Energy  
+[Contact Number]

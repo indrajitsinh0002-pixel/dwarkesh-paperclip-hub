@@ -14,6 +14,12 @@
       "role": "Copy & SEO Agent",
       "title": "Write Google Maps description for shop listing",
       "status": "ready"
+    },
+    {
+      "id": "T-03",
+      "role": "Client Outreach Agent",
+      "title": "Draft WhatsApp pitch for a Savli/Vadodara retail shop with 50% advance policy",
+      "status": "ready"
     }
   ]
 }

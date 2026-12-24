@@ -86,7 +86,7 @@ Hi [Shop Owner Name],
 
 Power cuts shouldn't cut into your daily retail sales. 
 
-I’m [Your Name] from **Dwarkesh Energy**. We help businesses in Savli and Vadodara stay up and running with reliable inverter and generator solutions tailored for retail shops.
+I’m Solanki Indrajit Sinh HitendraSinh from **Dwarkesh Energy**. We help businesses in Savli and Vadodara stay up and running with reliable inverter and generator solutions tailored for retail shops.
 
 **Why choose Dwarkesh Energy?**
 *   Top-tier brands with heavy-duty performance
@@ -98,6 +98,6 @@ I’m [Your Name] from **Dwarkesh Energy**. We help businesses in Savli and Vado
 Can we arrange a quick 2-minute call today to discuss the best power backup for your shop size? 
 
 Best regards,  
-**[Your Name]**  
+**Solanki Indrajit Sinh HitendraSinh**  
 Client Outreach Agent, Dwarkesh Energy  
-[Contact Number]
++91 70419 74293

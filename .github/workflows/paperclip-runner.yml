@@ -1,0 +1,66 @@
+name: Paperclip Runner
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_run:
+        description: "Type APPROVE to run tickets and push outputs"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  run-tickets:
+    runs-on: ubuntu-latest
+    environment: approval-gate
+    steps:
+      - name: Verify manual permission
+        if: ${{ github.event.inputs.confirm_run != 'APPROVE' }}
+        run: |
+          echo "Permission denied: type APPROVE to run."
+          exit 1
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run Gemini ticket runner and clean placeholders
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+        run: |
+          for i in 1 2 3; do
+            node runner.mjs && break
+            echo "503 retry $i..."
+            sleep 8
+          done
+          node -e '
+            const fs = require("node:fs");
+            const p = "outputs/latest-run.md";
+            if (fs.existsSync(p)) {
+              let md = fs.readFileSync(p, "utf8");
+              md = md
+                .replaceAll("[City/Region]", "Vadodara / Savli")
+                .replaceAll("[Phone Number]", "+91 70419 74293")
+                .replaceAll("[Your Name]", "Solanki Indrajit Sinh HitendraSinh")
+                .replaceAll("[Contact Number]", "+91 70419 74293")
+                .replaceAll("[Insert Website Link]", "https://indrajitsinh0002-pixel.github.io/dwarkesh-paperclip-hub/");
+              fs.writeFileSync(p, md, "utf8");
+            }
+          '
+
+      - name: Commit and push updated outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: approved paperclip run"
+            git push
+          fi
